@@ -43,7 +43,7 @@ Para ello, lo primero que hice fue pensar en qué materiales iba a utilizar, y, 
 <img src= "https://github.com/user-attachments/assets/ca7f646c-17fc-4134-aba6-d7617c558ad7">
 </p>
 
-Una vez pensado esto, el siguiente paso era ver cómo sería el circuito eléctrico de este proyecto, cosa que hice con thinkercad:
+Una vez pensado esto, el siguiente paso era ver cómo sería el circuito eléctrico de este proyecto, cosa que hice con thinkercad (NOTA: thinkercad no tenía sensor dht11, así que lo sustituí con el sensor negro de temperatura de la esquina inferior inzquierda):
 
 <p align="center">
 <img src= "https://github.com/user-attachments/assets/5db90c42-8335-4237-a168-8e26263eef14">
