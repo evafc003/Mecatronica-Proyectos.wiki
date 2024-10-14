@@ -3,7 +3,7 @@
 En esta wiki es dónde se realizará el estudio completo del proyecto, comenzando desde lo mas simple (cómo los bocetos y de dónde he sacado la idea) hasta lo más complejo (el proyecto completado)
 
 # 1. Inspiración e idea del proyecto
-## 1.1. Inspiración
+## Inspiración
 Cómo este proyecto es en grupo, pero yo tomé la decisión de hacerlo en solitario, buscaba un proyecto **sencillo y divertido** para que mi robot educativo mostrara el concepto de **"menos es más"**.
 
 Pensando en qué me podría basar, recordé [este vídeo de youtube](https://youtu.be/wlslwdB9Z4g?feature=shared). Lo que me llevó a tomar la siguiente decisión.
