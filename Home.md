@@ -1,0 +1,64 @@
+¡BIENVENIDOS A LA WIKI DE MI PROYECTO DE MECATRÓNICA!
+
+En esta wiki es dónde se realizará el estudio completo del proyecto, comenzando desde lo mas simple (cómo los bocetos y de dónde he sacado la idea) hasta lo más complejo (el proyecto completado)
+
+# 1. Inspiración e idea del proyecto
+## 1.1. Inspiración
+Cómo este proyecto es en grupo, pero yo tomé la decisión de hacerlo en solitario, buscaba un proyecto **sencillo y divertido** para que mi robot educativo mostrara el concepto de **"menos es más"**.
+
+Pensando en qué me podría basar, recordé [este vídeo de youtube](https://youtu.be/wlslwdB9Z4g?feature=shared). Lo que me llevó a tomar la siguiente decisión.
+
+## Mi proyecto: Cascarrabias-9000
+Debido a que este robot me pareció justo lo que quería, pero a su vez demasiado simple, decidí que mi proyecto sería ampliar este robot tan gracioso, a mi propio estilo.
+
+Para ello, lo primero que hice fue pensar en qué materiales iba a utilizar, y, al final, decidí utilizar lo siguiente:
+
+* **Microprocesador Arduino:** Éste iba a ser el cerebro de mi robot, debido a que lo he manejado antes y no me toca aprender nada nuevo
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/d225bc50-ad5b-4b21-bbbc-b83a73946b1b">
+</p>
+
+* **2 Servomotores:** Para lograr el movimiento del robot, uno sería para la tapa de la caja y el otro para la mano de nuestro amigo Cascarrabias.
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/054194ff-416b-44ae-aeb0-8b00e7e4221e">
+</p>
+
+* **1 Sensor DHT11 de Humedad:** Éste sería para la funcionalidad nueva que quería añadir, esto es, que dejase la pata en el botón hasta que lo soples (el año pasado comprobé que si soplas este sensor sus mediciones varían)
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/281fa0b4-9773-410a-a7b3-de6731caf929">
+</p>
+
+* **1 Sensor de Ultrasonidos:** Este sensor sería también para una funcionalidad añadida mía, esta es, que Cascarrabias tenga miedo al contacto humano y, si te acercas demasiado, éste se esconderá.
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/ad0c70c9-0aab-4656-89cf-a984017fbf30">
+</p>
+
+* **1 LED y 1 Botón:** Para replicar la función de que, pulsando el botón, despiertas a Cascarrabias porque le enciendes la luz
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/ca7f646c-17fc-4134-aba6-d7617c558ad7">
+</p>
+
+Una vez pensado esto, el siguiente paso era ver cómo sería el circuito eléctrico de este proyecto, cosa que hice con thinkercad:
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/5db90c42-8335-4237-a168-8e26263eef14">
+</p>
+
+# 2. Diseño
+Para esta parte del desarrollo, lo que había que hacer era ajustar el diagrama eléctrico anterior al diseño de nuestro cascarrabias, para ello, era necesario hacer bocetos y tener claros los materiales que íbamos a necesitar.
+
+Los bocetos los hice primero montando el cableado para ver la longitud de los cables y poder ver las medidas de todo. Después con Inkscape dibujé el cómo podría ser y por último, con Freecad, diseñé las piezas que necesitaría para traer a Cascarrabias-9000 del mundo de las ideas a la realidad. Dejo por aquí dichos bocetos:
+
+### Montaje real para ver las medidas
+### Boceto en Inkscape
+### Boceto en FreeCad
+
+Para los materiales, tenía más o menos claro que iba a imprimir mis diseños en 3D, ya que tenía acceso a una impresora, y era lo más sencillo.
+
+# 3. Montaje
+# 4. Programación del comportamiento
