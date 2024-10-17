@@ -19,11 +19,20 @@ Para ello, lo primero que hice fue pensar en qué componentes iba a utilizar, y,
 <img src= "https://github.com/user-attachments/assets/d225bc50-ad5b-4b21-bbbc-b83a73946b1b">
 </p>
 
-* **2 Servomotores:** Para lograr el movimiento del robot, uno sería para la tapa de la caja y el otro para la mano de nuestro amigo Cascarrabias.
+* **2 Servomotores:** Para lograr el movimiento del robot:
 
 <p align="center">
 <img src= "https://github.com/user-attachments/assets/054194ff-416b-44ae-aeb0-8b00e7e4221e">
 </p>
+
+Uno tendría conectado el brazo, que sólo debe dar una vuelta, demostramos el funcionamiento con este sencillo video de inkscape:
+
+![mecanismo_brazo](https://github.com/user-attachments/assets/88ca2c73-9302-487d-82d8-be2f43970537)
+
+Y el otro, es simplemente para abrir la caja y lleva el siguiente mecanismo:
+
+![pinion_and_crack](https://github.com/user-attachments/assets/d5cb0554-1c1a-47b6-bf3b-b11a3a4246b2)
+
 
 * **1 Sensor DHT11 de Humedad:** Éste sería para la funcionalidad nueva que quería añadir, esto es, que dejase la pata en el botón hasta que lo soples (el año pasado comprobé que si soplas este sensor sus mediciones varían)
 
@@ -56,7 +65,9 @@ Una vez pensado esto, el siguiente paso era ver cómo sería el circuito eléctr
 # 2. Diseño
 Para esta parte del desarrollo, lo que había que hacer era ajustar el diagrama eléctrico anterior al diseño de nuestro cascarrabias, para ello, era necesario hacer bocetos y tener claros los materiales que íbamos a necesitar.
 
-Los bocetos los hice primero montando el cableado para ver la longitud de los cables y poder ver las medidas de todo. Después con Inkscape dibujé el cómo podría ser y por último, con Freecad, diseñé las piezas que necesitaría para traer a Cascarrabias-9000 del mundo de las ideas a la realidad. Dejo por aquí dichos bocetos:
+Para los materiales, tenía claro que iba a imprimir mis diseños en 3D (que dejaré en el repositorio para que se puedan descargar) y comprar unas visagras, ya que tenía acceso a una impresora, y era lo más sencillo.
+
+En cuanto a los bocetos, los hice primero montando el cableado de forma sencilla para ver la longitud de los cables y poder ver las medidas de todo. Después con Inkscape dibujé el cómo podría ser y por último, con Freecad, diseñé las piezas que necesitaría para traer a Cascarrabias-9000 del mundo de las ideas a la realidad. Dejo por aquí dichos bocetos:
 
 ### Montaje real para ver las medidas
 Para este montaje, no utilicé todas las piezas explicadas anteriormente, ya que era sólo para orientarme a la hora de escoger el tamaño de la caja y que me entrase todo bien, así que lo consideraremos montaje versión 1:
@@ -65,25 +76,15 @@ Para este montaje, no utilicé todas las piezas explicadas anteriormente, ya que
 <img src= "https://github.com/user-attachments/assets/8ced0aed-f0b7-4b56-afd1-402f0036989a">
 </p>
 
-### Boceto en FreeCad
+### Diseño en FreeCad de la Caja
 Después del montaje versión 1, pude hacer un boceto de lo que sería la caja en FreeCad, con tapa y todo, ya que, esta se sijetaría a la base mediante unas visagras que se pueden adquirir en cualquier ferretería:
 
 Así es cómo quedó, la caja tiene un agujero ara poder conectar el arduino al ordenador sin necesidad de sacarlo:
 
 [video_caja.webm](https://github.com/user-attachments/assets/d3494006-34bc-4d2e-88e8-4fcd720c3a5c)
 
-### Movimiento de cascarrabias
-Para el movimiento de cascarrabias, el mecanismo es muy sencillo si tenemos 2 motores:
-
-Uno tiene conectado el brazo, que sólo debe dar una vuelta, demostramos el funcionamiento con este sencillo video de inkscape:
-
-![mecanismo_brazo](https://github.com/user-attachments/assets/88ca2c73-9302-487d-82d8-be2f43970537)
-
-Y el otro, es simplemente para abrir la caja y lleva el siguiente mecanismo:
-
-![pinion_and_crack](https://github.com/user-attachments/assets/d5cb0554-1c1a-47b6-bf3b-b11a3a4246b2)
-
-Para los materiales, tenía más o menos claro que iba a imprimir mis diseños en 3D y comprar unas visagras, ya que tenía acceso a una impresora, y era lo más sencillo.
+### Diseño en FreeCad de Cascarrabias
+Para diseñar a cascarrabias, sólo necesitaba hacerle la cara conectada al mecanismo pinion and crank para un motor y el brazo para el otro motor
 
 # 3. Montaje completo
 # 4. Programación del comportamiento
