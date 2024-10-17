@@ -68,6 +68,10 @@ Para este montaje, no utilicé todas las piezas explicadas anteriormente, ya que
 ### Boceto en FreeCad
 Después del montaje versión 1, pude hacer un boceto de lo que sería la caja en FreeCad, con tapa y todo, ya que, esta se sijetaría a la base mediante unas visagras que se pueden adquirir en cualquier ferretería:
 
+Así es cómo quedó, la caja tiene un agujero ara poder conectar el arduino al ordenador sin necesidad de sacarlo:
+
+[video_caja.webm](https://github.com/user-attachments/assets/d3494006-34bc-4d2e-88e8-4fcd720c3a5c)
+
 
 
 ### Boceto a mano
