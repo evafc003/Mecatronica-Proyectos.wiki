@@ -11,7 +11,7 @@ Pensando en qué me podría basar, recordé [este vídeo de youtube](https://you
 ## Mi proyecto: Cascarrabias-9000
 Debido a que este robot me pareció justo lo que quería, pero a su vez demasiado simple, decidí que mi proyecto sería ampliar este robot tan gracioso, a mi propio estilo.
 
-Para ello, lo primero que hice fue pensar en qué materiales iba a utilizar, y, al final, decidí utilizar lo siguiente:
+Para ello, lo primero que hice fue pensar en qué componentes iba a utilizar, y, al final, decidí utilizar lo siguiente:
 
 * **Microprocesador Arduino:** Éste iba a ser el cerebro de mi robot, debido a que lo he manejado antes y no me toca aprender nada nuevo
 
@@ -37,16 +37,20 @@ Para ello, lo primero que hice fue pensar en qué materiales iba a utilizar, y, 
 <img src= "https://github.com/user-attachments/assets/ad0c70c9-0aab-4656-89cf-a984017fbf30">
 </p>
 
-* **1 LED y 1 Botón:** Para replicar la función de que, pulsando el botón, despiertas a Cascarrabias porque le enciendes la luz
+* **1 LED y 1 SWITCH:** Para replicar la función de que, pulsando el botón, despiertas a Cascarrabias porque le enciendes la luz
 
 <p align="center">
 <img src= "https://github.com/user-attachments/assets/ca7f646c-17fc-4134-aba6-d7617c558ad7">
 </p>
 
-Una vez pensado esto, el siguiente paso era ver cómo sería el circuito eléctrico de este proyecto, cosa que hice con thinkercad (NOTA: thinkercad no tenía sensor dht11, así que lo sustituí con el sensor negro de temperatura de la esquina inferior inzquierda):
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/b77dd1cd-b241-46e1-927a-ea8d63eae503">
+</p>
+
+Una vez pensado esto, el siguiente paso era ver cómo sería el circuito eléctrico de este proyecto, cosa que hice con thinkercad (NOTA: thinkercad no tenía sensor dht11, así que lo sustituí con el sensor negro de temperatura de la esquina inferior inzquierda) y, tampoco tenía switch, así que lo sustituí por lo que tiene un cable negro y otro amarillo:
 
 <p align="center">
-<img src= "https://github.com/user-attachments/assets/5db90c42-8335-4237-a168-8e26263eef14">
+<img src= "https://github.com/user-attachments/assets/6d941478-1700-48e2-a434-dbcd26b80066">
 </p>
 
 # 2. Diseño
