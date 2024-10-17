@@ -72,10 +72,17 @@ Así es cómo quedó, la caja tiene un agujero ara poder conectar el arduino al 
 
 [video_caja.webm](https://github.com/user-attachments/assets/d3494006-34bc-4d2e-88e8-4fcd720c3a5c)
 
+### Movimiento de cascarrabias
+Para el movimiento de cascarrabias, el mecanismo es muy sencillo si tenemos 2 motores:
 
+Uno tiene conectado el brazo, que sólo debe dar una vuelta, demostramos el funcionamiento con este sencillo video de inkscape:
 
-### Boceto a mano
-Una vez tenía la caja, ya podía estructurar cómo iba a ser por dentro, así que me hice un boceto a mano para tenerlo más claro
+![mecanismo_brazo](https://github.com/user-attachments/assets/88ca2c73-9302-487d-82d8-be2f43970537)
+
+Y el otro, es simplemente para abrir la caja y lleva el siguiente mecanismo:
+
+![pinion_and_crack](https://github.com/user-attachments/assets/d5cb0554-1c1a-47b6-bf3b-b11a3a4246b2)
+
 Para los materiales, tenía más o menos claro que iba a imprimir mis diseños en 3D y comprar unas visagras, ya que tenía acceso a una impresora, y era lo más sencillo.
 
 # 3. Montaje completo
