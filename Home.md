@@ -59,10 +59,20 @@ Para esta parte del desarrollo, lo que había que hacer era ajustar el diagrama 
 Los bocetos los hice primero montando el cableado para ver la longitud de los cables y poder ver las medidas de todo. Después con Inkscape dibujé el cómo podría ser y por último, con Freecad, diseñé las piezas que necesitaría para traer a Cascarrabias-9000 del mundo de las ideas a la realidad. Dejo por aquí dichos bocetos:
 
 ### Montaje real para ver las medidas
-### Boceto en Inkscape
+Para este montaje, no utilicé todas las piezas explicadas anteriormente, ya que era sólo para orientarme a la hora de escoger el tamaño de la caja y que me entrase todo bien, así que lo consideraremos montaje versión 1:
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/8ced0aed-f0b7-4b56-afd1-402f0036989a">
+</p>
+
 ### Boceto en FreeCad
+Después del montaje versión 1, pude hacer un boceto de lo que sería la caja en FreeCad, con tapa y todo, ya que, esta se sijetaría a la base mediante unas visagras que se pueden adquirir en cualquier ferretería:
 
-Para los materiales, tenía más o menos claro que iba a imprimir mis diseños en 3D, ya que tenía acceso a una impresora, y era lo más sencillo.
 
-# 3. Montaje
+
+### Boceto a mano
+Una vez tenía la caja, ya podía estructurar cómo iba a ser por dentro, así que me hice un boceto a mano para tenerlo más claro
+Para los materiales, tenía más o menos claro que iba a imprimir mis diseños en 3D y comprar unas visagras, ya que tenía acceso a una impresora, y era lo más sencillo.
+
+# 3. Montaje completo
 # 4. Programación del comportamiento
