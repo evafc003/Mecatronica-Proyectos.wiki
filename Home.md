@@ -1,6 +1,8 @@
 ¡BIENVENIDOS A LA WIKI DE MI PROYECTO DE MECATRÓNICA!
 
-En esta wiki es dónde se realizará el estudio completo del proyecto, comenzando desde lo mas simple (cómo los bocetos y de dónde he sacado la idea) hasta lo más complejo (el proyecto completado)
+En esta wiki es dónde se realizará el estudio completo del proyecto, comenzando desde lo mas simple (cómo los bocetos y de dónde he sacado la idea) hasta lo más complejo (el proyecto completado).
+
+Todas las piezas que se usarán para este proyecto se pueden [descargar aquí](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles) para imprimirlas en 3D.
 
 # 1. Inspiración e idea del proyecto
 ## Inspiración
@@ -97,9 +99,7 @@ Para hacer el mecanismo de apertura, me fijé en este mecanismo que tiene la sig
 <img src= "https://github.com/user-attachments/assets/267b6c2c-5c3c-4f7d-97a3-48f2a15792a0" width="500">
 </p>
 
-Y, con esta guía, pude hacer el mecanismo de paertura de mi caja y por fin terminar su diseño. Todas las piezas que se usarán para este proyecto se pueden [descargar aquí](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles).
-
-De todas formas, dejo por aquí los planos de la caja y su tapa:
+Y, con esta guía, pude hacer el mecanismo de paertura de mi caja y por fin terminar su diseño, dejo por aquí los planos de la caja y su tapa, los diseños definitivos se encuentran [aquí](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles/Caja):
 
 #### Caja
 
