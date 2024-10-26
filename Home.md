@@ -97,20 +97,20 @@ Para hacer el mecanismo de apertura, me fijé en este mecanismo que tiene la sig
 <img src= "https://github.com/user-attachments/assets/267b6c2c-5c3c-4f7d-97a3-48f2a15792a0" width="500">
 </p>
 
-Y, con esta guía, pude hacer el mecanismo de paertura de mi caja y por fin terminar su diseño. Todas las piezas que se usarán para este proyecto se pueden [descargar aquí](enlaceadirectorio).
+Y, con esta guía, pude hacer el mecanismo de paertura de mi caja y por fin terminar su diseño. Todas las piezas que se usarán para este proyecto se pueden [descargar aquí](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles).
 
 De todas formas, dejo por aquí los planos de la caja y su tapa:
 
 #### Caja
 
 <p align="center">
-<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Multimedia/Fotos/Montaje_V1.jpeg">
+<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Planos/Planos_caja.svg">
 </p>
 
 #### Tapa
 
 <p align="center">
-<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Multimedia/Fotos/Montaje_V1.jpeg">
+<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Planos/Planos_tapa.svg">
 </p>
 
 ### Diseño en FreeCad de Cascarrabias
