@@ -104,13 +104,13 @@ De todas formas, dejo por aquí los planos de la caja y su tapa:
 #### Caja
 
 <p align="center">
-<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Planos/Planos_caja.svg">
+<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Planos/Planos_caja.jpeg">
 </p>
 
 #### Tapa
 
 <p align="center">
-<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Planos/Planos_tapa.svg">
+<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Planos/Planos_tapa.jpeg">
 </p>
 
 ### Diseño en FreeCad de Cascarrabias
