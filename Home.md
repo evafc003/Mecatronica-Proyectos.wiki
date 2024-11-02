@@ -121,6 +121,11 @@ Una vez montada la caja, quedó así:
 <img src= "">
 </p>
 
+El modelo arreglado de la caja, para que funcione bien, lo adjunto a continuación (si vas a replicar el proyecto, descarga este en lugar del anterior)
+
+#### Tapa Arreglada
+#### Caja Arreglada
+
 ### Diseño en FreeCad de Cascarrabias
 Para diseñar a cascarrabias, sólo necesitaba hacerle la cara conectada al mecanismo pinion and crank para un motor y el brazo para el otro motor
 
