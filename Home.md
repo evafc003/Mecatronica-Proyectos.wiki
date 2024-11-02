@@ -113,6 +113,14 @@ Y, con esta guía, pude hacer el mecanismo de paertura de mi caja y por fin term
 <img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Planos/Planos_tapa.jpeg">
 </p>
 
+Lamentablemente, las piezas no encajaron bien cuando se imprimieron, y, las visagras de la caja se rompieron, por lo que, a la hora del montaje, en lugar de usar la idea del modelo, utilicé unas visagras que compré para este propósito.
+
+Una vez montada la caja, quedó así:
+
+<p align="center">
+<img src= "">
+</p>
+
 ### Diseño en FreeCad de Cascarrabias
 Para diseñar a cascarrabias, sólo necesitaba hacerle la cara conectada al mecanismo pinion and crank para un motor y el brazo para el otro motor
 
