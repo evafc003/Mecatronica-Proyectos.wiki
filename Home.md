@@ -99,7 +99,7 @@ Para hacer el mecanismo de apertura, me fijé en este mecanismo que tiene la sig
 <img src= "https://github.com/user-attachments/assets/267b6c2c-5c3c-4f7d-97a3-48f2a15792a0" width="500">
 </p>
 
-Y, con esta guía, pude hacer el mecanismo de paertura de mi caja y por fin terminar su diseño, dejo por aquí los planos de la caja y su tapa, los diseños definitivos se encuentran [aquí](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles/Caja):
+Y, con esta guía, pude hacer el mecanismo de paertura de mi caja y por fin terminar su diseño, dejo por aquí los planos de la caja y su tapa, los diseños definitivos se encuentran [aquí para descargarlos](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles/Caja):
 
 #### Caja
 
@@ -145,13 +145,22 @@ Para ello que hice fue abrir esta imagen en inkscape, y, con una tableta gráfic
 <img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Diagramas_y_Bocetos/Boceto_cascarrabias/cascarrabias.svg">
 </p>
 
-Después, llevé el dibujo a FreeCad, y lo extruí y añadí un rectángulo para hacer una especie de "moneda cascarrabias"
+Después, llevé el dibujo a FreeCad, y lo extruí y añadí un rectángulo para hacer una especie de "moneda cascarrabias", aunque, los bordes que marcan la diferencia de colores no salienron, pero da igual porque se pueden pintar, o dejarlo en blanco para que cascarrabias parezca más un fantasma o criatura extraña:
 
 [cascarrabias_v1.webm](https://github.com/user-attachments/assets/fdeec026-37fd-418a-866e-73079f9f104e)
 
-Y, una vez terminé de ajustarlo todo, quedó así.
-
 Después, para hacer el diseño imprimible, pasé el stl generado por freecad a Blander para recortar los trozos los sobrantes, para así tener a cascarrabias terminado:
 
+
+Para imprimir este modelo, puedes visitar este [enlace para descargarlo](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles/Caja):
+
 # 3. Montaje completo
+
+Una vez impresas todas las piezas, podemos pasar a lo divertido del proyecto. ¡El montaje!
+
+Para que quede un explicación clara y más entretenida de seguir, aquí dejo un vídeo del montaje a modo de tutorial:
+
 # 4. Programación del comportamiento
+Una vez que cascarrabias está montado, ha llegado la hora de hacerle ser cascarrabias programando su comportamiento.
+
+Para ello, los componentes electrónicos que se mencionan al principio de esta wiki serán los protagonistas.
