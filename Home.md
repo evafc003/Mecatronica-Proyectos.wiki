@@ -137,7 +137,21 @@ Pero, para cascarrabias, había pensado basarme en esta imagen que encontré por
 <img src= "https://github.com/user-attachments/assets/1d3d5871-a8eb-4ccf-959d-7f4b84a80bc0">
 </p>
 
-Para diseñar nuestro cascarrabias, lo que hice fue
+Para diseñar nuestro cascarrabias, empecé por los bocetos.
+
+Para ello que hice fue abrir esta imagen en inkscape, y, con una tableta gráfica, la calqué de la forma que habíamos visto en clase:
+
+<p align="center">
+<img src= "https://github.com/evafc003/Mecatronica-Proyectos/blob/main/Diagramas_y_Bocetos/Boceto_cascarrabias/cascarrabias.svg">
+</p>
+
+Después, llevé el dibujo a FreeCad, y lo extruí y añadí un rectángulo para hacer una especie de "moneda cascarrabias"
+
+[cascarrabias_v1.webm](https://github.com/user-attachments/assets/fdeec026-37fd-418a-866e-73079f9f104e)
+
+Y, una vez terminé de ajustarlo todo, quedó así.
+
+Después, para hacer el diseño imprimible, pasé el stl generado por freecad a Blander para recortar los trozos los sobrantes, para así tener a cascarrabias terminado:
 
 # 3. Montaje completo
 # 4. Programación del comportamiento
