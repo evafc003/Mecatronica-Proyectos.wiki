@@ -127,7 +127,17 @@ El modelo arreglado de la caja, para que funcione bien, lo adjunto a continuaci�
 #### Caja Arreglada
 
 ### Diseño en FreeCad de Cascarrabias
-Para diseñar a cascarrabias, sólo necesitaba hacerle la cara conectada al mecanismo pinion and crank para un motor y el brazo para el otro motor
+Para diseñar a cascarrabias, sólo necesitaba hacerle la cara conectada al mecanismo pinion and crank para un motor y el brazo para el otro motor.
+
+El mecanismo, lo encontré en ![este enlace](https://www.thingiverse.com/thing:3878385), por lo que lo puse a imprimir y ya está.
+
+Pero, para cascarrabias, había pensado basarme en esta imagen que encontré por internet:
+
+<p align="center">
+<img src= "https://github.com/user-attachments/assets/1d3d5871-a8eb-4ccf-959d-7f4b84a80bc0">
+</p>
+
+Para diseñar nuestro cascarrabias, lo que hice fue
 
 # 3. Montaje completo
 # 4. Programación del comportamiento
