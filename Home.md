@@ -152,7 +152,7 @@ Después, llevé el dibujo a FreeCad, y lo extruí y añadí un rectángulo para
 Después, para hacer el diseño imprimible, pasé el stl generado por freecad a Blander para recortar los trozos los sobrantes, para así tener a cascarrabias terminado:
 
 
-Para imprimir este modelo, puedes visitar este [enlace para descargarlo](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles/Caja):
+Para imprimir este modelo, puedes visitar este [enlace para descargarlo](https://github.com/evafc003/Mecatronica-Proyectos/tree/main/Dise%C3%B1os_definitivos_imprimibles/Caja)
 
 # 3. Montaje completo
 
