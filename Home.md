@@ -4,7 +4,7 @@ En esta wiki es dónde se realizará el estudio completo del proyecto, comenzand
 
 Para describir el proyecto, esta wiki dispone de 2 tipos de documentación:
 
-[1. Documentación normal](https://github.com/evafc003/Mecatronica-Proyectos/wiki/1.-Documentaci%C3%B3n-normal): A modo de tutorial rápido para replicar este proyecto sin despeinarse 
+[1. Documentación corta](https://github.com/evafc003/Mecatronica-Proyectos/wiki/1.-Documentaci%C3%B3n-corta): A modo de tutorial rápido para replicar este proyecto sin despeinarse 
 
 [2. Documentación extendida](https://github.com/evafc003/Mecatronica-Proyectos/wiki/2.-Documentaci%C3%B3n-extendida): Para aquellos que quieran saber con detalle el desarrollo completo del proyecto, de principio a fin
 
